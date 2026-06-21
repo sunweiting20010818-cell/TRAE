@@ -1,0 +1,38 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://api.deepseek.com/anthropic",
+    "ANTHROPIC_AUTH_TOKEN": "sk-0851497980cc439fb91a58b52b53eae5",
+    "ANTHROPIC_MODEL": "deepseek-v4-pro[1m]",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "deepseek-v4-pro[1m]",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "deepseek-v4-pro[1m]",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "deepseek-v4-flash[1m]",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+    "CLAUDE_CODE_EFFORT_LEVEL": "max"
+  },
+  "permissions": {
+    "allow": [
+      "Bash(gh auth *)",
+      "Bash(gh --version)",
+      "Bash(brew --version)",
+      "Bash(curl -m 5 -s -o /dev/null -w \"%{http_code}\" https://raw.githubusercontent.com)",
+      "Bash(curl -m 5 -s -o /dev/null -w \"%{http_code}\" https://gitee.com)",
+      "Bash(env)",
+      "Bash(networksetup -listallnetworkservices)",
+      "Bash(nslookup raw.githubusercontent.com)",
+      "Bash(curl -v --connect-timeout 10 https://raw.githubusercontent.com)",
+      "Bash(git config *)",
+      "Read(//opt/homebrew/bin/**)",
+      "Bash(export https_proxy=http://127.0.0.1:7897)",
+      "Bash(curl -L -o /tmp/gh.tar.gz https://github.com/cli/cli/releases/latest/download/gh_2.130.0_macOS_arm64.tar.gz)",
+      "Bash(curl -sI -L https://github.com/cli/cli/releases/latest)",
+      "Bash(curl -L --progress-bar -o /tmp/gh.tar.gz https://github.com/cli/cli/releases/download/v2.95.0/gh_2.95.0_macOS_arm64.tar.gz)",
+      "Read(//private/tmp/**)",
+      "WebFetch(domain:github.com)",
+      "Bash(curl -s https://api.github.com/repos/cli/cli/releases/latest)",
+      "Bash(curl -L --progress-bar -o /tmp/gh.zip https://github.com/cli/cli/releases/download/v2.95.0/gh_2.95.0_macOS_arm64.zip)",
+      "Read(//tmp/**)",
+      "Bash(unzip -o gh.zip)",
+      "Bash(git init *)"
+    ]
+  }
+}
